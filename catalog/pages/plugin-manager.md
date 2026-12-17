@@ -1,6 +1,6 @@
 ---
-title: Plugin Manager manual
-nav: Manual
+title: Plugin Manager
+nav: Plugin Manager
 order: 12
 summary: How to use the Plugin Manager once it is installed - browsing, installing and updating, the web page, settings, thumbnails, drives, your own files, patches and fixing problems.
 ---
